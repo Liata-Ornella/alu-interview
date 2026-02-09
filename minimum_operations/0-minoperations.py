@@ -5,7 +5,7 @@ Minimum Operations
 
 
 def minOperations(n):
-    """Calculate the minimum number of Copy/Paste operations to reach n 'H' characters."""
+    """Minimum Operations"""
     if n <= 1:
         return 0
 
